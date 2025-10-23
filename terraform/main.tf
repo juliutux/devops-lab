@@ -166,11 +166,6 @@ resource "aws_db_instance" "postgres" {
   tags = { Name = "devops-lab-db" }
 }
 
-output "ec2_public_ip" {
-  description = "IP público da instância EC2"
-  value       = aws_instance.web.public_ip
-}
-
 output "rds_endpoint" {
   description = "Endpoint do banco de dados PostgreSQL"
   value       = aws_db_instance.postgres.address
